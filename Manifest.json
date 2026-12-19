@@ -1,0 +1,16 @@
+{
+  "name": "Cute Kettle — Plant Cabinet",
+  "short_name": "Cute Kettle",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#fff7f2",
+  "theme_color": "#fff7f2",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
