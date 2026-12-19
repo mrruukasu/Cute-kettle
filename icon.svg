@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180">
+  <rect width="180" height="180" rx="40" fill="#ffeef3"/>
+  <!-- Handle -->
+  <path d="M124 76 C154 72, 158 118, 126 122" fill="none" stroke="#ff9ebb" stroke-width="11" stroke-linecap="round"/>
+  <!-- Spout -->
+  <path d="M62 104 L28 84 L34 72 L68 88 Z" fill="#a8e6cf" stroke="#7bc8ac" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="29" cy="77" rx="5" ry="9" transform="rotate(-25 29 77)" fill="#ffd1df" stroke="#f09db8" stroke-width="2"/>
+  <!-- Kettle body -->
+  <rect x="56" y="66" width="72" height="68" rx="24" fill="#b8ecda" stroke="#7bc8ac" stroke-width="3.5"/>
+  <!-- Lid -->
+  <ellipse cx="92" cy="66" rx="26" ry="8" fill="#ffd1df" stroke="#f09db8" stroke-width="2.5"/>
+  <circle cx="92" cy="56" r="6" fill="#ff9ebb"/>
+  <!-- Cute face -->
+  <circle cx="80" cy="98" r="4" fill="#5c4b51"/>
+  <circle cx="104" cy="98" r="4" fill="#5c4b51"/>
+  <path d="M87 104 Q92 109 97 104" fill="none" stroke="#5c4b51" stroke-width="3" stroke-linecap="round"/>
+  <ellipse cx="72" cy="104" rx="5" ry="3" fill="#ffa8c5" opacity="0.75"/>
+  <ellipse cx="112" cy="104" rx="5" ry="3" fill="#ffa8c5" opacity="0.75"/>
+</svg>
